@@ -51,6 +51,8 @@ More-than-human appraoches to biodiversity research are looking at how we can ma
 
 ## Media
 
+- [Natural History Museum gardens record 92 new species](https://blooloop.com/news/natural-history-museum-species-gardens) Blooloop (2026)
+
 - [Natural History Museum deploys sensor network to decode urban biodiversity with AWS](https://www.computerweekly.com/feature/Natural-History-Museum-deploys-sensor-network-to-decode-urban-biodiversity-with-AWS) Computer Weekly (2025)
 
 - [Natural History Museum turns on sensors in high-tech gardens to monitor nature](https://www.independent.co.uk/climate-change/news/natural-history-museum-amazon-web-services-london-museum-south-kensington-b2833217.html)
